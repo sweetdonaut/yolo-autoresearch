@@ -1,0 +1,8 @@
+__pycache__/
+*.py[oc]
+.venv/
+runs/
+datasets/
+results.tsv
+*.pt
+run.log

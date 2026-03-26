@@ -1,0 +1,13 @@
+[project]
+name = "yolo-autoresearch"
+version = "0.1.0"
+description = "Autonomous object detection research with YOLOv11 on VisDrone"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "ultralytics>=8.3.0",
+    "torch>=2.0.0",
+    "matplotlib>=3.7.0",
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+]
