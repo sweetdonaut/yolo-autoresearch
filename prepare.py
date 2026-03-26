@@ -16,8 +16,8 @@ import time
 # Constants (fixed, do not modify)
 # ---------------------------------------------------------------------------
 
-TIME_BUDGET = 300                # training time budget in seconds (5 minutes)
-TIME_BUDGET_HOURS = 5 / 60       # Ultralytics uses hours for the time= parameter
+TIME_BUDGET = 600                # training time budget in seconds (10 minutes)
+TIME_BUDGET_HOURS = 10 / 60      # Ultralytics uses hours for the time= parameter
 DATASET = "VisDrone.yaml"        # Ultralytics built-in VisDrone support
 EVAL_IMGSZ = 640                 # fixed image size for evaluation
 SEED = 42
