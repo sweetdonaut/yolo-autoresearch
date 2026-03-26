@@ -18,7 +18,7 @@ from prepare import TIME_BUDGET_HOURS, DATASET, EVAL_IMGSZ, SEED
 # ---------------------------------------------------------------------------
 
 # Model selection
-MODEL = "yolo26l.pt"            # yolo26l - larger YOLO26
+MODEL = "yolo26x.pt"            # yolo26x - extra large YOLO26
 
 # Optimizer
 OPTIMIZER = "auto"              # SGD, Adam, AdamW, NAdam, RAdam, RMSProp, auto
