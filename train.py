@@ -18,7 +18,7 @@ from prepare import TIME_BUDGET_HOURS, DATASET, EVAL_IMGSZ, SEED
 # ---------------------------------------------------------------------------
 
 # Model selection
-MODEL = "yolo11n.pt"            # yolo11n/s/m.pt or path to custom .yaml
+MODEL = "yolo11s.pt"            # yolo11n/s/m.pt or path to custom .yaml
 
 # Optimizer
 OPTIMIZER = "auto"              # SGD, Adam, AdamW, NAdam, RAdam, RMSProp, auto
