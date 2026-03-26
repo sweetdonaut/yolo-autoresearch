@@ -47,7 +47,7 @@ DFL = 1.5                       # distribution focal loss weight
 # Augmentation
 MOSAIC = 1.0                    # mosaic probability (0-1)
 MIXUP = 0.0                     # mixup probability (0-1)
-COPY_PASTE = 0.0                # copy-paste probability (0-1)
+COPY_PASTE = 0.3                # copy-paste probability (0-1)
 HSV_H = 0.015                   # hue augmentation
 HSV_S = 0.7                     # saturation augmentation
 HSV_V = 0.4                     # brightness augmentation
